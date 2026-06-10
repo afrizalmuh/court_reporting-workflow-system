@@ -1,0 +1,156 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+button:hover { opacity: 0.85; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn-primary { background: #3b82f6; color: #fff; }
+.btn-danger  { background: #ef4444; color: #fff; }
+.btn-ghost   { background: #e2e8f0; color: #475569; }
+.btn-sm      { padding: 4px 10px; font-size: 12px; }
+
+input, select, textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+  width: 100%;
+  background: #fff;
+  outline: none;
+}
+input:focus, select:focus, textarea:focus { border-color: #3b82f6; }
+
+label { font-size: 12px; font-weight: 600; color: #64748b; display: block; margin-bottom: 4px; }
+
+.form-group { margin-bottom: 12px; }
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 18px;
+}
+
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100;
+}
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 420px;
+  max-width: 95vw;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.modal h3 { margin-bottom: 16px; font-size: 16px; }
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.badge-NEW        { background: #dbeafe; color: #1d4ed8; }
+.badge-ASSIGNED   { background: #fef3c7; color: #92400e; }
+.badge-TRANSCRIBED{ background: #ede9fe; color: #5b21b6; }
+.badge-REVIEWED   { background: #d1fae5; color: #065f46; }
+.badge-COMPLETED  { background: #f0fdf4; color: #14532d; border: 1px solid #86efac; }
+
+.tag-physical { background: #fee2e2; color: #991b1b; font-size: 11px; padding: 2px 8px; border-radius: 20px; }
+.tag-remote   { background: #e0f2fe; color: #0369a1; font-size: 11px; padding: 2px 8px; border-radius: 20px; }
+
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 11px; text-transform: uppercase; color: #94a3b8; padding: 8px 12px; border-bottom: 1px solid #e2e8f0; }
+td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+
+.page { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 52px;
+}
+.header .logo { font-weight: 700; font-size: 15px; color: #1e293b; }
+.header nav { display: flex; gap: 4px; }
+.header nav button {
+  background: none;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #64748b;
+  font-weight: 500;
+}
+.header nav button.active {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.section-header h2 { font-size: 16px; font-weight: 600; }
+
+.flex-gap { display: flex; gap: 8px; align-items: center; }
+.ml-auto { margin-left: auto; }
+
+.payment-box {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.payment-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  min-width: 130px;
+}
+.payment-item .label { font-size: 11px; color: #94a3b8; }
+.payment-item .value { font-size: 15px; font-weight: 700; color: #0f172a; }
+
+.empty-state { text-align: center; color: #94a3b8; padding: 40px 0; }
+
+.actions-cell { display: flex; gap: 6px; }
+
+.avail-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+.avail-yes { background: #22c55e; }
+.avail-no  { background: #94a3b8; }
+
+.error-msg { color: #dc2626; font-size: 12px; margin-top: 6px; }

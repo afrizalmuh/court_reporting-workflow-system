@@ -1,0 +1,15 @@
+{
+  "name": "reporting-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && pnpm dev",
+    "dev:frontend": "cd frontend && pnpm dev",
+    "db:migrate": "cd backend && pnpm db:migrate",
+    "db:seed": "cd backend && pnpm db:seed",
+    "db:generate": "cd backend && pnpm db:generate",
+    "test:backend": "cd backend && pnpm test",
+    "test:frontend": "cd frontend && pnpm test",
+    "test": "pnpm test:backend && pnpm test:frontend"
+  }
+}
